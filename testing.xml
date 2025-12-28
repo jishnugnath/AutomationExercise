@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="SuiteBrowser">
+<test thread-count="5" name="TestCasesRound1">
+		<classes>
+			<!--class name="testCases.TC001_Login"/ -->
+			<!-- class name="testCases.TC02_ProductPresent"/ -->
+			<!-- class name="testCases.TC001_RegisterationTest"/-->
+			<class name="testCases.RegressionLoginTest"/>
+		</classes>
+	</test> <!-- TC01 -->
+</suite> <!-- SuiteBrowser -->

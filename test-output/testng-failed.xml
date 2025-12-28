@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SuiteBrowser]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="TestCasesRound1(failed)">
+    <classes>
+      <class name="testCases.RegressionLoginTest">
+        <methods>
+          <include name="ReportEnd"/>
+          <include name="startDriver"/>
+          <include name="endDriver"/>
+          <include name="verify_Registration" invocation-numbers="0 1"/>
+        </methods>
+      </class> <!-- testCases.RegressionLoginTest -->
+    </classes>
+  </test> <!-- TestCasesRound1(failed) -->
+</suite> <!-- Failed suite [SuiteBrowser] -->
